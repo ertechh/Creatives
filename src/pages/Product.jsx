@@ -64,7 +64,7 @@ const Product = () => {
   }
 
   return (
-    <div className="animate-fade-in bg-blue-300">
+    <div className="animate-fade-in">
       {/* Breadcrumb */}
       <div className="container-luxe pt-6 text-[11px] uppercase tracking-luxe text-orange-500">
         <Link to="/" className="hover:text-orange-900">Home</Link>
