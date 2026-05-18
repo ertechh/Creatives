@@ -127,7 +127,7 @@ const ProductCard = ({ product, index = 0 }) => {
 
       <Link to={`/product/${product.id}`} className="block pt-3 pb-2">
         <p className="eyebrow text-orange-500">{product.brand}</p>
-        <h3 className="mt-1 text-[25px] font-medium text-gold-700 tracking-wide leading-snug line-clamp-1 group-hover:text-purple-500 transition-colors duration-500">
+        <h3 className="mt-1 text-[25px] font-medium text-gold-700 tracking-wide leading-snug line-clamp-1 group-hover:text-orange-500 transition-colors duration-500">
           {product.name}
         </h3>
         <div className="mt-2 flex items-center justify-between gap-3">

@@ -10,11 +10,11 @@ const banners = [
   {
     key: 'sneakers',
     tone: 'plum',   // plum-800 background, ivory text, gold accents
-    eyebrow: 'The Sneaker Edit',
-    title: 'Nappa, suede,\nquiet soles.',
+    eyebrow: 'The Sneaker Vault',
+    title: 'Nubuck, suede,\nquiet soles.',
     image: U('1600269452121-4f2416e55c28'),
     links: [
-      { to: '/men',   label: 'Shop Men'   },
+      { to: '/shop/shoes',   label: 'Shop Men'   },
       { to: '/women', label: 'Shop Women' }
     ]
   },
@@ -25,7 +25,7 @@ const banners = [
     title: 'Bags, built\nto outlast seasons.',
     image: U('1548036328-c9fa89d128fa'),
     links: [
-      { to: '/women', label: 'Shop Bags'       },
+      { to: '/shop/bags', label: 'Shop Bags'       },
       { to: '/new-in', label: 'See the Edit'  }
     ]
   }
@@ -35,7 +35,7 @@ const Banner = ({ b }) => {
   const isPlum = b.tone === 'plum'
   return (
     <div className={`group relative overflow-hidden
-                     ${isPlum ? 'bg-plum-800 text-ivory-50' : 'bg-ivory-50 text-plum-900'}
+                     ${isPlum ? 'bg-transparent text-ivory-50' : 'bg-transparent text-plum-900'}
                      shadow-cardHover`}>
       {/* Inner outline frame (Puma-style) */}
       <div className={`pointer-events-none absolute inset-3 md:inset-4 border

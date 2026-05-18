@@ -41,8 +41,8 @@ const Home = () => {
       {/* ============ CATEGORY TRIPTYCH ============ */}
       <section className="container-luxe py-20">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <p className="eyebrow text-orange-500">The House</p>
-          <h2 className="mt-3 font-display text-4xl md:text-5xl text-orange-500">Shop by category</h2>
+          <p className="eyebrow text-gold-400">The House</p>
+          <h2 className="mt-3 font-display text-4xl md:text-5xl text-gold-400">Shop by category</h2>
         </div>
         <div className="grid gap-5 md:grid-cols-3">
           {[
@@ -84,8 +84,8 @@ const Home = () => {
       <section className="container-luxe py-10 md:py-16">
         <div className="flex items-end justify-between mb-10 gap-4">
           <div>
-            <p className="eyebrow text-orange-500">Just Arrived</p>
-            <h2 className="mt-2 font-display text-4xl md:text-5xl">New in this week</h2>
+            <p className="eyebrow text-gold-400">Just Arrived</p>
+            <h2 className="mt-2 font-display text-4xl md:text-5xl text-gold-400">New in this week</h2>
           </div>
           <Link to="/new-in" className="hidden md:inline-flex items-center gap-2 text-[11px] uppercase tracking-luxe text-plum-800 hover:text-gold-700 transition-colors group">
             View all
@@ -110,9 +110,9 @@ const Home = () => {
         <div className="container-luxe">
           <div className="flex items-end justify-between mb-10 gap-4">
             <div>
-              <p className="eyebrow text-green-500">This Week’s drop</p>
-              <h2 className="mt-2 font-display text-4xl md:text-5xl">Best sellers</h2>
-              <p className="mt-2 text-orange-500 text-sm max-w-md">The pieces flying out of the house this week — across women and men.</p>
+              <p className="eyebrow text-black">This Week’s drop</p>
+              <h2 className="mt-2 font-display text-4xl md:text-5xl text-black">Best sellers</h2>
+              <p className="mt-2 text-text-black text-sm max-w-md">The pieces flying out of the house this week — across women and men.</p>
             </div>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 md:gap-6">

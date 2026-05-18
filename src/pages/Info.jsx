@@ -21,9 +21,9 @@ const INFO = {
     qa: [
       ['How do I place an order?', 'Everything goes through WhatsApp. Pick the piece, colour and size — then tap "Order on WhatsApp". The message is pre-filled; just send it.'],
       ['Do you ship worldwide?', 'Yes. Dispatch is included on every order.'],
-      ['How long does delivery take?', 'Typically 3–7 working days, depending on destination.'],
+      ['How long does delivery take?', 'Typically 5–14 working days, depending on destination.'],
       ['What currency are prices in?', 'Prices display in GBP (£). We accept payment in local currency at checkout.'],
-      ['Can I return an item?', 'Yes — unworn, within 14 days. Reach out on WhatsApp and we\'ll arrange pickup.'],
+      // ['Can I return an item?', 'Yes — unworn, within 5 days. Reach out on WhatsApp and we\'ll arrange pickup.'],
       ['Do you offer size guides?', 'Yes, each product has a size-guide link. Or ask us on WhatsApp for personalised sizing help.']
     ]
   },
@@ -69,7 +69,7 @@ const INFO = {
     body: [
       'Promotions and sale pricing apply only to items flagged as "Sale" on site at the time of order.',
       'Discount codes cannot be combined, and do not apply to third-party brand listings with price locks.',
-      'We reserve the right to cancel orders we believe are placed in bad faith — including resale arbitrage.'
+      'We reserve the right to cancel orders placed in bad faith, including fraud or abuse of our terms.'
     ]
   },
   'customer-promise': {
@@ -182,7 +182,7 @@ const INFO = {
     title: 'Student and graduates',
     eyebrow: 'Discounts and membership',
     body: [
-      'Verified students and recent graduates get 15% off all full-price items.',
+      'Verified students and recent graduates get 5% off all full-price items.',
       'Apply your verification on WhatsApp — we verify via Student Beans / Graduate Beans.'
     ]
   },
@@ -190,7 +190,7 @@ const INFO = {
     title: 'Student and youth discount',
     eyebrow: 'Discounts and membership',
     body: [
-      'Under-25? Ask on WhatsApp — 10% off your first order, no verification needed. Just be cool about it.'
+      'Under-18? Ask on WhatsApp — 10% off your first order, no verification needed. Just be cool about it.'
     ]
   },
 
@@ -199,8 +199,8 @@ const INFO = {
     title: 'Fashion Feed',
     eyebrow: 'Content and services',
     body: [
-      'A small monthly dispatch with the pieces we\'re wearing, the 0528creatives Inc. we\'re visiting, and the stories behind the collections.',
-      'No discount spam — once a month, read in five minutes.',
+      'Join our fashion family. See what we\'re loving right now. Real people, Real style. Shop looks from our community.',
+      'Feed your fashion obsession — guilt-free.',
       'Ask us on WhatsApp to be added.'
     ]
   },
@@ -236,7 +236,7 @@ const Info = () => {
       <section className="container-luxe py-12 md:py-16 grid lg:grid-cols-[2fr_1fr] gap-12">
         <div className="max-w-2xl">
           {data.body && (
-            <div className="space-y-5 text-plum-800 text-[17px] leading-relaxed">
+            <div className="space-y-5 text-white text-[17px] leading-relaxed">
               {data.body.map((p, i) => <p key={i}>{p}</p>)}
             </div>
           )}
@@ -246,10 +246,10 @@ const Info = () => {
               {data.qa.map(([q, a], i) => (
                 <details key={i} className="group py-5">
                   <summary className="flex items-center justify-between cursor-pointer list-none">
-                    <span className="font-display text-lg md:text-xl text-plum-900 pr-4">{q}</span>
-                    <span className="text-2xl text-plum-500 transition-transform duration-300 group-open:rotate-45 shrink-0">+</span>
+                    <span className="font-display text-lg md:text-xl text-white pr-4">{q}</span>
+                    <span className="text-2xl text-orange-500 transition-transform duration-300 group-open:rotate-45 shrink-0">+</span>
                   </summary>
-                  <p className="mt-3 text-plum-700 leading-relaxed">{a}</p>
+                  <p className="mt-3 text-gold-400 leading-relaxed">{a}</p>
                 </details>
               ))}
             </div>
@@ -259,7 +259,7 @@ const Info = () => {
             <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-3">
               {data.links.map((l) => (
                 <li key={l.to}>
-                  <Link to={l.to} className="flex items-center gap-2 text-plum-800 hover:text-gold-700 transition-colors group">
+                  <Link to={l.to} className="flex items-center gap-2 text-gold-400 hover:text-orange-500 transition-colors group">
                     <IconArrow className="w-4 h-4 opacity-40 group-hover:opacity-100 transition-opacity" />
                     <span className="link-underline">{l.label}</span>
                   </Link>
@@ -269,9 +269,9 @@ const Info = () => {
           )}
 
           <div className="mt-10">
-            <Link to="/" className="btn-outline group">
+            <Link to="/" className="btn-outline group text-white bg-orange-500">
               Back to home
-              <IconArrow className="w-4 h-4 rotate-180 transition-transform duration-500 group-hover:-translate-x-1" />
+              <IconArrow className="w-4 h-4 rotate-180 transition-transform duration-1000 group-hover:-translate-x-3" />
             </Link>
           </div>
         </div>

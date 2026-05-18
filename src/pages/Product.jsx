@@ -64,14 +64,14 @@ const Product = () => {
   }
 
   return (
-    <div className="animate-fade-in">
+    <div className="animate-fade-in bg-white">
       {/* Breadcrumb */}
-      <div className="container-luxe pt-6 text-[11px] uppercase tracking-luxe text-orange-500">
+      <div className="container-luxe pt-6 text-[11px] uppercase tracking-luxe text-black">
         <Link to="/" className="hover:text-orange-900">Home</Link>
         <span className="mx-2">/</span>
         <Link to={`/${product.category}`} className="hover:text-orange-500 capitalize">{product.category}</Link>
         <span className="mx-2">/</span>
-        <span className="text-orange-500">{product.name}</span>
+        <span className="text-black">{product.name}</span>
       </div>
 
       <div className="container-luxe py-10 grid lg:grid-cols-[1.2fr_1fr] gap-10 lg:gap-16">
@@ -111,8 +111,8 @@ const Product = () => {
 
         {/* Info */}
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <p className="eyebrow text-orange-500">{product.brand}</p>
-          <h1 className="mt-2 font-display text-3xl md:text-4xl text-white leading-tight">{product.name}</h1>
+          <p className="eyebrow text-black">{product.brand}</p>
+          <h1 className="mt-2 font-display text-3xl md:text-4xl text-black leading-tight">{product.name}</h1>
           {product.compareAtPrice > product.price ? (
             <p className="mt-4 text-2xl flex items-baseline gap-3">
               <span className="line-through text-orange-400 text-xl">{currency(product.compareAtPrice)}</span>
@@ -124,7 +124,7 @@ const Product = () => {
           ) : (
             <p className="mt-4 text-2xl text-orange-500">{currency(product.price)}</p>
           )}
-          <p className="mt-1 text-xs text-orange-500">Tax & worldwide dispatch not included</p>
+          <p className="mt-1 text-xs text-black">Tax & worldwide dispatch not included</p>
 
           <div className="divider-luxe my-8" />
 
@@ -132,7 +132,7 @@ const Product = () => {
           {product.variants?.length > 0 && (
             <div>
               <div className="flex items-center justify-between mb-3">
-                <p className="eyebrow text-white">Colour — {variant.color}</p>
+                <p className="eyebrow text-black-900">Colour — {variant.color}</p>
               </div>
               <div className="flex flex-wrap gap-3">
                 {product.variants.map((v, i) => (
@@ -155,7 +155,7 @@ const Product = () => {
           {product.sizes?.length > 1 && (
             <div className="mt-8">
               <div className="flex items-center justify-between mb-3">
-                <p className="eyebrow text-white">Size {size && <span className="normal-case text-orange-500 tracking-normal ml-1">— {size}</span>}</p>
+                <p className="eyebrow text-black-900">Size {size && <span className="normal-case text-orange-500 tracking-normal ml-1">— {size}</span>}</p>
                 <button className="text-[10px] uppercase tracking-luxe text-orange-500 hover:text-orange-500">Size guide</button>
               </div>
               <div className="grid grid-cols-4 sm:grid-cols-6 gap-2">
@@ -164,7 +164,7 @@ const Product = () => {
                     key={s}
                     onClick={() => setSize(s)}
                     className={`border py-3 text-xs tracking-wide transition-all duration-300
-                      ${size === s ? 'border-red-900 bg-orange-500 text-white' : 'border-orange-500 text-white hover:border-green-900'}`}
+                      ${size === s ? 'border-red-900 bg-orange-500 text-black-900' : 'border-orange-500 text-black-900 hover:border-green-900'}`}
                   >{s}</button>
                 ))}
               </div>
@@ -209,7 +209,7 @@ const Product = () => {
           {/* Description */}
           <div className="mt-10">
             <p className="eyebrow mb-3 text-orange-500">About this piece</p>
-            <p className="text-white leading-relaxed">{product.description}</p>
+            <p className="text-black-900 leading-relaxed">{product.description}</p>
           </div>
 
           {/* Guarantees */}
@@ -236,8 +236,8 @@ const Product = () => {
         <section className="container-luxe py-16">
           <div className="flex items-end justify-between mb-8">
             <div>
-              <p className="eyebrow text-orange-500">The Edit</p>
-              <h2 className="mt-2 font-display text-3xl md:text-4xl">You may also admire</h2>
+              <p className="eyebrow text-black">Feel free to make an offer on certain pricing</p>
+              <h2 className="mt-2 font-display text-3xl md:text-4xl text-gold-400">You may also admire</h2>
             </div>
             <Link to={`/${product.category}`} className="hidden md:inline-flex items-center gap-2 text-[11px] uppercase tracking-luxe text-plum-800 hover:text-gold-700 transition-colors group">
               View all <IconArrow className="w-4 h-4 transition-transform duration-500 group-hover:translate-x-1" />

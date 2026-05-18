@@ -15,13 +15,13 @@ const SUBCATEGORIES = new Set([
 
 const COPY_BY_SLUG = {
   'new-in':       { eyebrow: 'Just Arrived',  title: 'New in this week.',     sub: 'The freshest additions to the house.' },
-  'sale':         { eyebrow: 'Sale',          title: 'The Sale Edit.',         sub: 'Hand-selected pieces, generously reduced.' },
-  'best-sellers': { eyebrow: 'This Week',     title: 'Best sellers.',          sub: 'The pieces flying out the door.' },
-  'brands':       { eyebrow: 'Brands',        title: 'Shop by brand.',         sub: 'Independent labels and heritage houses.' },
-  'clothing':     { eyebrow: 'Clothing',      title: 'All clothing.',          sub: 'Tailoring, knitwear, dresses and beyond.' },
-  'shoes':        { eyebrow: 'Shoes',         title: 'All shoes.',             sub: 'Italian leather, hand-finished soles.' },
+  'sale':         { eyebrow: 'Sale',          title: 'SALES !!!',         sub: 'Hand-selected pieces, generously reduced.' },
+  'best-sellers': { eyebrow: 'This Week',     title: 'Best Sellers.',          sub: 'The pieces flying out the door.' },
+  'brands':       { eyebrow: 'Brands',        title: 'Explore Brands.',         sub: 'Independent labels and heritage houses.' },
+  'clothing':     { eyebrow: 'Clothing',      title: 'Get Dressed.',          sub: 'Tailoring, knitwear, dresses and beyond.' },
+  'shoes':        { eyebrow: 'Shoes',         title: 'Shoes.',             sub: 'Italian leather, hand-finished soles.' },
   'sneakers':     { eyebrow: 'Sneakers',      title: 'The sneaker edit.',      sub: 'Court, runner and platform — quietly cut.' },
-  'bags':         { eyebrow: 'Bags',          title: 'All bags.',              sub: 'Calfskin, lambskin, and the pieces worth carrying.' },
+  'bags':         { eyebrow: 'Bags',          title: 'Bags.',              sub: 'Calfskin, lambskin, and the pieces worth carrying.' },
   'jeans':        { eyebrow: 'Denim',         title: 'Denim, refined.',        sub: 'Selvedge weaves and slow-fashion cuts.' },
   'accessories':  { eyebrow: 'Accessories',   title: 'Accessories.',           sub: 'The finishing pieces.' },
   'jewelry':      { eyebrow: 'Jewelry',       title: 'Jewelry.',               sub: 'Fashion and fine.' },
@@ -105,12 +105,12 @@ const Listing = ({ kind }) => {
           </p>
         </div>
 
-        <label className="inline-flex items-center gap-3 text-[11px] uppercase tracking-luxe text-plum-700">
+        <label className="inline-flex items-center gap-3 text-[11px] uppercase tracking-luxe text-gold-400">
           Sort
           <select
             value={f.sortBy}
             onChange={(e) => f.setSortBy(e.target.value)}
-            className="bg-transparent border-b border-plum-300 py-1.5 px-2 text-[11px] uppercase tracking-luxe text-plum-900 focus:outline-none focus:border-plum-900"
+            className="bg-transparent border-b border-plum-300 py-1.5 px-2 text-[11px] uppercase tracking-luxe text-orange-500 focus:outline-none focus:border-gold-400"
           >
             <option value="featured">Featured</option>
             <option value="new">Newest</option>
